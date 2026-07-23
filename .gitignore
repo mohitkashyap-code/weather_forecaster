@@ -221,6 +221,10 @@ __marimo__/
 # Customs
 data/raw/*
 data/processed/*
+data/*.duckdb
+data/*.parquet
+data/*.csv
 models/*
 
 !.gitkeep
+!models.gitkeep
